@@ -20,13 +20,6 @@ Building and Breaking things, solving problems, and exploring new technologies. 
   <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,supabase,git,github" />
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VikashRajcoder&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VikashRajcoder&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
 ## 🌐 Connect With Me
 
 <p align="left">
